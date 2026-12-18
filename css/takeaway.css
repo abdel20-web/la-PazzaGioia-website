@@ -1,0 +1,53 @@
+main {
+    min-height: 100vh;
+    padding-top: 300px ;  
+}
+
+#hero {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    margin: 0 auto;       
+    color: black ;
+    width: 40%;
+    font-family: "Alegreya Sans", Arial, sans-serif ;
+}
+
+#hero ul {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start ;   
+    padding-left: 20px;
+    list-style: disc ;
+    color: black ;
+
+}
+#hero a {
+   color: black;
+   font-weight:bold ;
+}
+.livraison-logo{
+    padding-bottom: 50px;
+    padding-top: 80px;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    gap: 30px;
+}
+
+.main-contact{
+    padding-top: 50px;
+    
+}
+.photo-main-end{
+    display: flex;
+    gap: 100px;
+    width: 50%;
+    max-width: 1040px;
+    margin: 0 auto;  
+    padding-top: 100px;        
+    padding-bottom: 100px;
+    height: 700px;
+}

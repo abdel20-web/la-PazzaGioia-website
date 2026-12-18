@@ -1,0 +1,165 @@
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+    }
+
+    /* Navbar */
+    #navbar {
+        position: absolute;
+        flex-direction: column;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 10px;
+        
+    }
+    body:has(#photo-acceuil1) #navbar {
+        position: relative;
+    }
+  
+
+
+
+    #LaPazzaGioia-Logo {
+        width: 130px;
+        margin: 0;
+        padding: 0;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    header .btn,
+    header button {
+        padding: 8px;
+    }
+
+    /* Accueil */
+    #hero-contenair>img {
+        height: 350px;
+    }
+
+    #content-piazza {
+        height: auto;
+        box-sizing: border-box;
+        padding: 60px 20px;
+    }
+
+    /* Menu */
+    #Menu-Pazza {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #Menu-Pazza h2 {
+        padding-left: 0;
+    }
+
+    summary {
+        padding-right: 0;
+    }
+
+    .plat {
+        padding: 20px 0;
+    }
+
+    .plat h3,
+    .plat p {
+        padding-left: 0;
+    }
+
+    .plat ul {
+        padding-left: 20px;
+    }
+
+    hr {
+        width: 90%;
+    }
+
+    /* About */
+    .welcome-about,
+    .about-body,
+    .about-main-end {
+        flex-direction: column;
+    }
+
+    .welcome,
+    .about-menu {
+        margin: 0 20px;
+    }
+
+    .about-body img,
+    .about-main-end img {
+        width: 100%;
+        height: 350px;
+    }
+
+    /* Gallery */
+    #hero:has(.gallery-image) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 300px 15px 60px;
+    }
+
+    #hero .gallery-image {
+        width: 100%;
+        height: 350px;
+    }
+
+    /* Takeaway et Catering */
+    #hero:has(> p) {
+        width: auto;
+        padding: 0 20px;
+    }
+
+    .livraison-logo {
+        width: auto;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .livraison-logo img {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    .photo-main-end {
+        flex-direction: column;
+        width: auto;
+        height: auto;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .photo-main-end img {
+        width: 100%;
+        height: 300px;
+    }
+
+    /* Contact et footer */
+    .hero-contact {
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .footer-contenair {
+        flex-direction: column;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #hero-contenair > img,
+    #hero .gallery-image,
+    .welcome-about img,
+    .about-body img,
+    .about-main-end img,
+    .photo-main-end img {
+        width: 100%;
+        height: auto;
+    }
+}

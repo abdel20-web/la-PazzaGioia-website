@@ -1,0 +1,138 @@
+
+
+/*  =========================
+       HEADER & NAVIGATION
+    ========================= */
+
+
+
+#Menu-Pazza{
+
+    padding-top: 300px;
+    background-color: #d2cabe;
+    color: #333;
+    font-family: sans-serif;
+    padding-left: 40px;
+    padding-bottom: 200px;
+    
+}
+
+
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  padding-right: 500px;
+   
+}
+
+summary::after {
+  content: "+";
+  font-size: 40px;
+  font-weight: 100;
+  transition: transform 0.4s ease;
+}
+
+
+details[open] summary::after {
+  content: "−";
+  transform: rotate(180deg);
+}
+
+#Menu-Pazza h1{
+    padding-bottom: 50px;
+}
+
+#Menu-Pazza h1 ,
+#Menu-Pazza h2 {
+    font-weight: 300;
+    text-align: center;
+   
+
+  
+}
+.plat{
+    padding: 30px 0 10px 150px;
+}
+.plat p{
+    color: black;
+    font-size: small;
+    padding-left: 400px;
+
+
+}
+.plat li{
+    color: black;
+    font-size: small;
+}
+.plat ul{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 415px;
+    list-style: disc;
+}
+.plat h3 ,
+.plat h2 {
+    padding-left: 400px;
+    font-size: medium;
+    
+}
+hr {
+    width: 50%;
+    border:none;
+    border-top: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    
+  
+}
+#Menu-Pazza h2 {
+    padding-left: 500px;
+    font-size:large;
+}
+
+/*menuouvertureeffet tiroir*/
+
+details[open] .Menu {
+    animation: tiroir 0.5s ease;
+}
+
+@keyframes tiroir {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/*  =========================
+         Footer
+    ========================= */
+
+
+footer {
+    background-color: #2C2827;
+    color: white;
+    padding: 40px;
+}
+
+
+.footer-contenair {
+    display: flex;
+    justify-content: space-around;
+    margin-left: -100px;
+    text-align:left;
+    
+}
+
+footer a {
+    color: white;
+    
+}
